@@ -23,6 +23,8 @@ The report assesses participation, digital coordination, compensation, and Russi
 **Research status:** Provisionally Assessed — Pending External Records  
 **Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — published 24 November 2026
 
+The report assesses whether the fire was deliberately set, whether a filming assignment preceded it, and what the evidence supports about Russian-intelligence direction. It identifies the forensic and court records that could resolve those questions.
+
 ### CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
 **Research status:** In progress  
