@@ -26,6 +26,8 @@ The report distinguishes adjudicated facts, reported evidence, assessments, and 
 **Status:** Research in progress  
 **Publication:** Not yet published
 
+We reviewed an anonymized judgment and are checking the docket discrepancy and whether the judgment is final.
+
 ## Future comparative assessments
 
 Cross-case analysis of recruitment, reconnaissance, tasking, and physical operations will be considered after underlying case records and claims have been sufficiently evaluated.
