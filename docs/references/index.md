@@ -9,6 +9,7 @@ updated: 2026-11-20
 [Home](../) · [Methodology](../methodology.html) · [CASE-001 report](../cases/case-001-vilnius-ikea.html)
 
 - [CASE-002 source register](case-002-marywilska-44.html)
+- [CASE-003 source register](case-003-chelm-warehouse.html)
 
 ## CASE-001 source register
 

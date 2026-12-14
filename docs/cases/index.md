@@ -23,10 +23,10 @@ The report distinguishes adjudicated facts, reported evidence, assessments, and 
 
 ## CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
-**Status:** Research in progress  
-**Publication:** Not yet published
+**Status:** Provisionally Assessed — Pending External Records  
+**Publication:** [Read the assessment](case-003-chelm-warehouse.html) — published 14 December 2026
 
-We reviewed an anonymized judgment and are checking the docket discrepancy and whether the judgment is final.
+The conviction is documented. A discrepancy in court docket references leaves finality unconfirmed.
 
 ## Future comparative assessments
 

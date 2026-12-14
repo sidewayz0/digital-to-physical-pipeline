@@ -27,8 +27,8 @@ The report assesses whether the fire was deliberately set, whether a filming ass
 
 ### CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
-**Research status:** In progress  
-**Public report:** Not yet published
+**Status:** Provisionally Assessed — Pending External Records  
+**Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — published 14 December 2026
 
 ## Explore the research
 
