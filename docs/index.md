@@ -18,7 +18,7 @@ This publication examines how recruitment, reconnaissance, and physical operatio
 
 The report assesses participation, digital coordination, compensation, and Russian-intelligence direction. It distinguishes judicial findings from investigative accounts and identifies the records needed to resolve remaining uncertainties.
 
-### CASE-002 — Marywilska 44 Shopping Center Fire
+### CASE-002 — Marywilska 44 Shopping Center Fire (2024)
 
 **Research status:** Provisionally Assessed — Pending External Records  
 **Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — published 24 November 2026

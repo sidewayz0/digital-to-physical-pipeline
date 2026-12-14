@@ -16,7 +16,7 @@ The following entries reflect the research pipeline. An entry appearing here doe
 
 The report distinguishes adjudicated facts, reported evidence, assessments, and outstanding records. Its provisional assessment will be maintained unless subsequent review warrants a change.
 
-## CASE-002 — Marywilska 44 Shopping Center Fire
+## CASE-002 — Marywilska 44 Shopping Center Fire (2024)
 
 **Status:** Provisionally Assessed — Pending External Records  
 **Publication:** [Read the assessment](case-002-marywilska-44.html) — published 24 November 2026
