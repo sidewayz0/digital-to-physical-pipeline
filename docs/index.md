@@ -21,14 +21,14 @@ The report assesses participation, digital coordination, compensation, and Russi
 ### CASE-002 — Marywilska 44 Shopping Center Fire (2024)
 
 **Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — published 24 November 2026
+**Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — updated 14 December 2026
 
 The report assesses whether the fire was deliberately set, whether a filming assignment preceded it, and what the evidence supports about Russian-intelligence direction. It identifies the forensic and court records that could resolve those questions.
 
 ### CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
 **Status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — published 14 December 2026
+**Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — updated 14 December 2026
 
 ## Explore the research
 

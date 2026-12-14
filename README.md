@@ -17,8 +17,8 @@ This repository is the **public research publication**, not the underlying priva
 | Investigation | Research status | Public report |
 | --- | --- | --- |
 | CASE-001 — Vilnius IKEA Arson (2024) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-001-vilnius-ikea.md) — updated 20 November 2026 |
-| CASE-002 — Marywilska 44 Shopping Center Fire (2024) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-002-marywilska-44.md) — published 24 November 2026 |
-| CASE-003 — Chełm Warehouse Sabotage Preparation (2025) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-003-chelm-warehouse.md) — published 14 December 2026 |
+| CASE-002 — Marywilska 44 Shopping Center Fire (2024) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-002-marywilska-44.md) — updated 14 December 2026
+| CASE-003 — Chełm Warehouse Sabotage Preparation (2025) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-003-chelm-warehouse.md) — updated 14 December 2026
 
 CASE-001, CASE-002 and CASE-003 are published as provisional assessments with explicit confidence statements, public citations, and unresolved evidence gaps.
 
