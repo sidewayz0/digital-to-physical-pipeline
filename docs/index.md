@@ -3,9 +3,7 @@ layout: default
 title: Russian Hybrid Operations in Europe
 ---
 
-# Russian Hybrid Operations in Europe
-
-**An independent intelligence research project examining digital recruitment, proxy networks, reconnaissance, and sabotage.**
+# Research focus
 
 How do online contacts lead to reconnaissance or sabotage? Each investigation examines the evidence for recruitment, the roles of intermediaries, and any links to Russian intelligence. Attribution is assessed separately for each case.
 
