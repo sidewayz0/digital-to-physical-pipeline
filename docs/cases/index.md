@@ -7,7 +7,7 @@ title: Investigations
 
 [Home](../) · [Methodology](../methodology.html)
 
-The following entries reflect the research pipeline. An entry appearing here does **not** mean that a completed public analytical report is available.
+This page lists published assessments and investigations in progress. Each entry gives the incident year and current research status.
 
 ## CASE-001 — Vilnius IKEA Arson (2024)
 

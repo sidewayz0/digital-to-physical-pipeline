@@ -7,7 +7,7 @@ title: About
 
 [Home](./)
 
-**The Digital-to-Physical Pipeline** is an independent open-source intelligence research project focused on Russian recruitment, reconnaissance, and hybrid operations in Europe.
+**Russian Hybrid Operations in Europe** is an independent intelligence research project examining digital recruitment, proxy networks, reconnaissance, and sabotage.
 
 Its aim is to develop detailed, evidence-led case studies that separate verified facts, allegations, and analytical judgments. Over time, individual investigations may support carefully bounded comparisons across cases.
 

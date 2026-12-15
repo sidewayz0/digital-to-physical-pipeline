@@ -1,6 +1,6 @@
-# The Digital-to-Physical Pipeline
+# Russian Hybrid Operations in Europe
 
-Independent, source-documented research into Russian intelligence recruitment, reconnaissance, and hybrid operations in Europe.
+An independent intelligence research project examining digital recruitment, proxy networks, reconnaissance, and sabotage.
 
 ## Publication
 

@@ -9,7 +9,7 @@ title: Methodology
 
 ## Research purpose and scope
 
-**The Digital-to-Physical Pipeline** examines publicly documented Russian intelligence recruitment, reconnaissance, and hybrid operations in Europe. The initial case-study focus is Poland and Lithuania, with cross-case comparisons reserved for when there is sufficient independently evaluated evidence.
+**Russian Hybrid Operations in Europe** examines how people are recruited, what tasks they carry out, and what evidence links those activities to Russian intelligence. Each case treats sponsorship as a question to investigate. The initial case-study focus is Poland and Lithuania, with cross-case comparisons reserved for when there is sufficient independently evaluated evidence.
 
 The central concern is not simply whether an incident occurred, but what public evidence can establish about its participants, tasking, recruitment pathways, preparation, possible intelligence connections, and implications.
 
