@@ -28,6 +28,12 @@ The report distinguishes adjudicated facts, reported evidence, assessments, and 
 
 The conviction is documented. A discrepancy in court docket references leaves finality unconfirmed.
 
+## CASE-004 — Milrem Robotics, Tallinn (2026)
+
+**Research in progress · Assessment pending**
+
+[Case overview](case-004-milrem-robotics.html) · [Source register](../references/case-004-milrem-robotics.html)
+
 ## Future comparative assessments
 
 Cross-case analysis of recruitment, reconnaissance, tasking, and physical operations will be considered after underlying case records and claims have been sufficiently evaluated.

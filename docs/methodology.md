@@ -13,6 +13,8 @@ title: Methodology
 
 The central concern is not simply whether an incident occurred, but what public evidence can establish about its participants, tasking, recruitment pathways, preparation, possible intelligence connections, and implications.
 
+[CASE-004](cases/case-004-milrem-robotics.html) extends the inquiry to Estonia and the related Latvian proceedings for this incident. Its inclusion leaves two questions open. Did digital recruitment occur, and was the recruitment network independent of earlier cases? Cross-case comparisons will treat missing evidence as unknown.
+
 ## Source hierarchy
 
 The research prioritizes material according to its proximity to the underlying facts, evidentiary transparency, and ability to corroborate specific claims:

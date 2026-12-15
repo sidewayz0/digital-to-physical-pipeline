@@ -30,6 +30,12 @@ The report assesses whether the fire was deliberately set, whether a filming ass
 **Status:** Provisionally Assessed — Pending External Records  
 **Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — updated 14 December 2026
 
+### CASE-004 — Milrem Robotics, Tallinn (2026)
+
+**Research in progress · Assessment pending**
+
+[Case overview](cases/case-004-milrem-robotics.html) · [Source register](references/case-004-milrem-robotics.html)
+
 ## Explore the research
 
 - [Investigations](cases/)

@@ -10,6 +10,7 @@ updated: 2026-11-20
 
 - [CASE-002 source register](case-002-marywilska-44.html)
 - [CASE-003 source register](case-003-chelm-warehouse.html)
+- [CASE-004 source register](case-004-milrem-robotics.html) · Research in progress
 
 ## CASE-001 source register
 
