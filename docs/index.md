@@ -25,8 +25,10 @@ The report assesses whether the fire was deliberately set, whether a filming ass
 
 ### CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
-**Status:** Provisionally Assessed — Pending External Records  
+**Research status:** Provisionally Assessed — Pending External Records  
 **Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — updated 14 December 2026
+
+The report assesses Telegram recruitment and tasking, payment for reconnaissance, and why the intended warehouse fire did not occur. It documents the conviction and explains why the available evidence is insufficient to independently assess foreign-intelligence sponsorship.
 
 ### CASE-004 — Milrem Robotics, Tallinn (2026)
 
