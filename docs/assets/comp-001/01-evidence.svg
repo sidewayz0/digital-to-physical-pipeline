@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="408" viewBox="0 0 480 408" role="img" aria-labelledby="title desc">
+<title id="title">Where the evidence differs</title><desc id="desc">Moderate confidence in Russian commissioning for Vilnius and Marywilska, and in digital recruitment for Chełm. No case supports both judgments.</desc>
+<g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="480" height="408" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="480" height="5" rx="0" fill="#00665e"/>
+<rect x="0" y="5" width="480" height="403" rx="0" fill="#fafcfc"/>
+<path d="M0 407 L480 407" stroke="#c5d2d7" stroke-width="2" fill="none"/>
+<text x="18" y="32" font-size="14" font-weight="700" fill="#00665e" text-anchor="start">FIG. 01   /   EVIDENCE MATRIX</text>
+<text x="462" y="32" font-size="14" font-weight="700" fill="#415b6a" text-anchor="end">COMP-001</text>
+<text x="18" y="65" font-size="23" font-weight="700" fill="#132f41" text-anchor="start">Where the evidence differs</text>
+<text x="230" y="99" font-size="17" font-weight="700" fill="#132f41" text-anchor="middle">Digital</text>
+<text x="230" y="120" font-size="17" font-weight="700" fill="#132f41" text-anchor="middle">recruitment</text>
+<text x="385" y="99" font-size="17" font-weight="700" fill="#132f41" text-anchor="middle">Russian</text>
+<text x="385" y="120" font-size="17" font-weight="700" fill="#132f41" text-anchor="middle">commissioning</text>
+<text x="18" y="158" font-size="19" font-weight="700" fill="#132f41" text-anchor="start">Vilnius</text>
+<text x="18" y="179" font-size="15" font-weight="400" fill="#415b6a" text-anchor="start">IKEA</text>
+<rect x="156" y="134" width="148" height="58" rx="4" fill="#eff3f5"/>
+<text x="230" y="169" font-size="17" font-weight="700" fill="#415b6a" text-anchor="middle">Unresolved</text>
+<rect x="311" y="134" width="148" height="58" rx="4" fill="#00665e"/>
+<text x="385" y="169" font-size="17" font-weight="700" fill="white" text-anchor="middle">Moderate</text>
+<text x="18" y="222" font-size="19" font-weight="700" fill="#132f41" text-anchor="start">Marywilska</text>
+<text x="18" y="243" font-size="15" font-weight="400" fill="#415b6a" text-anchor="start">Warsaw</text>
+<rect x="156" y="198" width="148" height="58" rx="4" fill="#eff3f5"/>
+<text x="230" y="221" font-size="16" font-weight="700" fill="#415b6a" text-anchor="middle">Existing</text>
+<text x="230" y="241" font-size="16" font-weight="700" fill="#415b6a" text-anchor="middle">participant</text>
+<rect x="311" y="198" width="148" height="58" rx="4" fill="#00665e"/>
+<text x="385" y="233" font-size="17" font-weight="700" fill="white" text-anchor="middle">Moderate</text>
+<text x="18" y="286" font-size="19" font-weight="700" fill="#132f41" text-anchor="start">Chełm</text>
+<text x="18" y="307" font-size="15" font-weight="400" fill="#415b6a" text-anchor="start">Warehouse</text>
+<rect x="156" y="262" width="148" height="58" rx="4" fill="#00665e"/>
+<text x="230" y="297" font-size="17" font-weight="700" fill="white" text-anchor="middle">Moderate</text>
+<rect x="311" y="262" width="148" height="58" rx="4" fill="#eff3f5"/>
+<text x="385" y="297" font-size="17" font-weight="700" fill="#415b6a" text-anchor="middle">Unresolved</text>
+<path d="M18 337 L462 337" stroke="#c5d2d7" stroke-width="1" fill="none"/>
+<text x="18" y="364" font-size="16" font-weight="700" fill="#00665e" text-anchor="start">Moderate = our confidence in the finding.</text>
+<text x="18" y="388" font-size="16" font-weight="400" fill="#415b6a" text-anchor="start">Unresolved = insufficient evidence.</text>
+</g>
+</svg>
