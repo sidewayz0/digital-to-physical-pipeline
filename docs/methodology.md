@@ -44,11 +44,21 @@ Incident dates, dates when events were disclosed, dates of judicial action, and 
 
 Convictions, charges, prosecutorial assertions, official intelligence statements, and independent analytical conclusions have different evidentiary meanings and will be labeled accordingly.
 
+## Testing judgments against the evidence
+
+For each judgment, identify the underlying evidence, the strongest alternative explanation and what would change the assessment. Trace repeated accounts to their origin. A court decision can establish a conviction even when the available reasons do not let readers reconstruct the evidence for sponsorship.
+
+Separate the occurrence of an incident, deliberate intent, coordination, foreign involvement and identification of a particular state or service. Assess each proposition on its own evidence. For example, an advance filming instruction can support a finding of deliberate ignition. Using that finding in turn to establish when the instruction arrived would be circular.
+
+Test what remains if official attribution statements and comparisons with other incidents are set aside. Explain when the conclusion depends on an agency’s access to undisclosed information. Shared sources, overlapping investigations and similar conduct limit how much one case can corroborate another.
+
 ## Confidence and limitations
 
 Assessments should state their evidentiary basis, significant alternatives, information gaps, and confidence levels where relevant. Confidence reflects the quality and convergence of evidence, not the perceived severity of a threat.
 
 If full court records or other material primary records have not been obtained or reviewed, that limitation will remain visible in the publication. Subsequent evidence may warrant revision, and revisions should be documented through version history and dated updates.
+
+A dated revision may change confidence after reassessing existing evidence. Preserve the evidence cutoff in that situation and record the reasoning in the report’s revision history.
 
 ## Publication and source protection
 
