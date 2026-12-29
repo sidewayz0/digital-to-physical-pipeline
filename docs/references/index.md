@@ -13,6 +13,10 @@ updated: 2026-11-20
 - [CASE-004 source register](case-004-milrem-robotics.html)
 - [CASE-005 source register](case-005-warsaw-obi.html) · Research in progress
 
+## Comparative source registers
+
+- [COMP-001 — Poland and Lithuania (2024–2025)](comp-001-poland-lithuania.html)
+
 ## CASE-001 source register
 
 This register documents the public sources cited in the [Vilnius IKEA assessment](../cases/case-001-vilnius-ikea.html), reviewed for the report’s evidence cutoff of 20 November 2026. Descriptive English entry titles identify the records; they are not presented as verbatim translations of original titles. Passage locators refer to the linked originals. Records held by the researcher are documented below with passage locators.
