@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+<style>
+
+*{box-sizing:border-box}
+body{margin:0;background:#faf9f5;color:#242626;font:19px/1.6 Georgia,serif}
+main{max-width:1040px;margin:auto;padding:24px 5% 75px}
+article{max-width:680px;margin:auto}
+header,footer,.label,figcaption,.refs,table,.dates,.rail,.scroll{font-family:Arial,sans-serif}
+header,footer{display:flex;gap:14px;flex-wrap:wrap;justify-content:space-between;font-size:12px;letter-spacing:1.3px;text-transform:uppercase;font-weight:700;padding:13px 0;border-top:4px solid;border-bottom:1px solid}
+header span,em,.label,.accent{color:#943b23}
+h1{font:normal clamp(36px,5vw,62px)/1.04 Georgia;letter-spacing:-.035em;max-width:880px;margin:42px auto 16px}
+h2,h3,h4{line-height:1.18;font-weight:normal;letter-spacing:-.02em;text-wrap:balance}
+h2{font-size:34px;margin-top:2em;border-top:1px solid;padding-top:14px}
+h3{font-size:28px;margin-top:1.9em}
+h4{font-size:28px;margin:7px 0 22px}
+a{color:#16546b;text-decoration-thickness:1px;text-underline-offset:3px}
+a[href*="#src"]{font:13px Arial;white-space:nowrap}
+p{margin:1em 0}
+figure,aside{margin:44px 0}
+figure.wide{margin-inline:calc((100% - min(88vw,880px))/2)}
+figure img{width:100%;height:auto;display:block}
+figcaption,.refs,.rail{font-size:14px;line-height:1.45;color:#474948;margin-top:10px}
+figcaption b{color:#262626}
+small{font:12px/1.4 Arial;display:block;margin-top:6px}
+.rail{max-width:880px;margin:0 auto 28px}
+.lead{font-size:23px;line-height:1.45}
+.label{font-weight:bold;font-size:12px;text-transform:uppercase;letter-spacing:1.4px;border-top:2px solid #343333;padding-top:10px}
+table{font-size:15px;line-height:1.38;width:100%;border-collapse:collapse;text-align:left}
+th,td{padding:10px 8px;border-bottom:1px solid #c8c6bd;vertical-align:top}
+th{border-bottom:1px solid #333}
+td:first-child,th:first-child{padding-left:0}
+th:last-child,td:last-child{padding-right:0}
+.evidence td:first-child{font-weight:bold}
+.evidence .yes{color:#134f49;font-weight:bold}
+.yes:before{content:'● ';font-size:15px}
+.evidence th{vertical-align:bottom}
+aside{border-top:2px solid #222;border-bottom:1px solid #777;display:grid;grid-template-columns:1fr 1.8fr;gap:24px;padding:18px 0}
+aside .label{border:0;padding:0}
+aside img{width:100%;display:block}
+aside p{font-size:17px;line-height:1.4}
+aside h4{margin-bottom:8px}
+.dates{font-size:15px;line-height:1.4}
+.dates section{display:grid;grid-template-columns:104px 1fr;gap:12px}
+.dates section>span{border-top:1px solid #999;padding:12px 0;font-weight:700}
+.dates dl{margin:0;border-left:1px solid #777;padding-left:22px}
+.dates dt{padding-top:12px;border-top:1px solid #c9c8c0;font-weight:bold;position:relative}
+.dates dt:before{content:'';position:absolute;left:-27px;top:17px;border:5px solid #993b22;border-radius:50%}
+.dates dd{margin:4px 0 20px}
+.dates section+section{margin-top:18px}
+.dates section+section dl{border-left:1px solid #777}
+.axis,.range{position:relative;margin:0 16px}
+.axis{height:30px;border-bottom:1px solid #777}
+.axis span{position:absolute;transform:translateX(-50%);font-size:13px}
+.range{height:10px;background:#e4e0d7}
+.range div{background:#1a5153;height:100%}
+.range i{position:absolute;height:20px;top:-5px;width:4px;background:#ac421e;border:1px solid white}
+.bar{display:flex;justify-content:space-between;align-items:end;margin:20px 0 8px;gap:12px}
+.bar strong{font:normal 25px Georgia;white-space:nowrap}
+.note{margin:8px 0 0 10%;color:#8a3219;font-weight:bold}
+.scroll{overflow-x:auto}
+footer{margin-top:60px}
+ @media(max-width:620px){body{font-size:17px}
+main{padding-inline:5vw}
+figure.wide{margin-inline:0}
+.lead{font-size:20px}
+aside{display:block}
+aside img{margin:0 auto 18px;max-height:420px;object-fit:contain}
+table{font-size:14px}
+td,th{padding:8px 4px}
+.evidence td{font-size:13px}
+.dates section{grid-template-columns:72px 1fr}
+.dates dl{padding-left:14px}
+.dates dt:before{left:-19px}
+.bar strong{font-size:20px}
+.bar{font-size:14px}
+}
+@media print{body{background:white;font-size:12pt}
+figure,aside,tr{break-inside:avoid}
+h2,h3{break-after:avoid}
+figure.wide{margin-inline:0}
+}
+
+
+nav{display:flex;flex-wrap:wrap;gap:6px 18px;font:15px Arial;margin:1em 0}
+article>h1{margin-inline:calc((100% - min(88vw,880px))/2)}
+article>table{display:block;overflow-x:auto;width:100%}
+article>table td{min-width:128px}
+article>table th{vertical-align:bottom}
+#executive-summary + p{font-size:1.14em;line-height:1.46}
+.label{break-after:avoid}a{text-underline-offset:3px}
+@media(max-width:620px){article>h1{margin-inline:0}article>table td{min-width:104px}article>table{font-size:14px}.evidence th{font-size:13px}aside h4{margin-bottom:16px}}
+@media print{article>table{display:table}article>h1{margin-inline:0}}
+</style>
+</head>
+<body>
+<main>
+<header><a href="../">{{ site.title | escape }}</a><span>{{ page.assessment_id }} · Provisional</span></header>
+<article>
+{{ content }}
+</article>
+<footer><a href="../cases/">Investigations</a><a href="../methodology.html">Methodology</a><a href="../references/">Source documentation</a></footer>
+</main>
+</body>
+</html>
