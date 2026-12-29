@@ -45,7 +45,7 @@ The fire and cross-border detentions are documented. The recruitment channel, fi
 
 ### COMP-001 — Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
 
-**Provisional comparative assessment · Version 1**  
+**Provisional comparative assessment · Version 2**  
 [Read the assessment](../comparisons/comp-001-poland-lithuania.html)
 
 Three incidents, two participants and an unresolved number of networks. The comparison examines where the evidence for digital recruitment, paid assignments and foreign intelligence commissioning overlaps.
