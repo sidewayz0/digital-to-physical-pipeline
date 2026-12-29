@@ -1,0 +1,18 @@
+---
+---
+@import "{{ site.theme }}";
+
+@media screen {
+  html, body { color-scheme: dark; background: #16191d; color: #d3d8de; }
+  h1, h2, h3, h4, h5, h6, strong, b, dt, th { color: #f1f3f5; }
+  a, a small { color: #8ec7f7; }
+  a:visited { color: #c0b5ed; }
+  a:hover, a:focus, a:hover small { color: #c3e4ff; text-decoration: underline; }
+  a:focus-visible { outline: 2px solid #8ec7f7; outline-offset: 3px; }
+  section caption, section figcaption, small, footer, blockquote { color: #b9c3ce; }
+  td, th, section, blockquote, pre { border-color: #414953; }
+  th, pre, code, header ul, header li { background: #21272e; color: #e2e8ee; border-color: #414953; }
+  hr { background: #414953; }
+  header ul a, header ul a strong { color: #b4d9fa; }
+  ::selection { background: #345578; color: white; }
+}
