@@ -24,6 +24,10 @@ This repository is the **public research publication**, not the underlying priva
 
 CASE-001, CASE-002, CASE-003 and CASE-004 are published as provisional assessments with explicit confidence statements, public citations, and unresolved evidence gaps.
 
+## Comparative assessments
+
+- [COMP-001 — Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)](docs/comparisons/comp-001-poland-lithuania.md)
+
 ## Publication principles
 
 - Separate established facts, allegations, and analyst assessments.
