@@ -37,6 +37,12 @@ The Chełm assessment examines Telegram recruitment and paid reconnaissance. It 
 
 The assessment examines the Tallinn fire and Latvia’s handover of three suspects. It explains why Russian commissioning is assessed with moderate confidence and why the available evidence leaves recruitment and payment unresolved.
 
+### CASE-005 — Warsaw OBI Arson (2024)
+
+**Research in progress · Assessment pending**
+
+[Case overview](cases/case-005-warsaw-obi.html)
+
 ## Explore the research
 
 - [Investigations](cases/)
