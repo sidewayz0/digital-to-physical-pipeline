@@ -16,3 +16,8 @@
   header ul a, header ul a strong { color: #b4d9fa; }
   ::selection { background: #345578; color: white; }
 }
+
+@media screen and (max-width: 540px) {
+  section { overflow-wrap: anywhere; }
+  td, th { padding: 6px 3px; }
+}
