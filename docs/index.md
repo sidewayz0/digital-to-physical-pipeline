@@ -43,6 +43,15 @@ The assessment examines the Tallinn fire and Latvia’s handover of three suspec
 
 [Case overview](cases/case-005-warsaw-obi.html)
 
+## Comparative assessments
+
+### COMP-001 — Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
+
+**Provisional comparative assessment · Version 1**  
+[Read the assessment](comparisons/comp-001-poland-lithuania.html)
+
+Three incidents, two participants and an unresolved number of networks. The comparison examines where the evidence for digital recruitment, paid assignments and foreign intelligence commissioning overlaps.
+
 ## Explore the research
 
 - [Investigations](cases/)
