@@ -30,9 +30,10 @@ The conviction is documented. A discrepancy in court docket references leaves fi
 
 ## CASE-004 — Milrem Robotics, Tallinn (2026)
 
-**Research in progress · Assessment pending**
+**Status:** Provisionally Assessed — Pending External Records  
+**Publication:** [Read the assessment](case-004-milrem-robotics.html) — published 28 December 2026
 
-[Case overview](case-004-milrem-robotics.html) · [Source register](../references/case-004-milrem-robotics.html)
+The fire and cross-border detentions are documented. The recruitment channel, financial incentives and connections to earlier networks remain unresolved.
 
 ## Future comparative assessments
 
