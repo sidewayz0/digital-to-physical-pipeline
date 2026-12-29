@@ -2,17 +2,20 @@
 layout: default
 title: "CASE-004 Public Source Register"
 case_id: CASE-004
-case_status: "Research in progress"
-updated: 2026-12-15
+case_status: "Provisionally Assessed — Pending External Records"
+evidence_cutoff: 2026-12-28
+published: 2026-12-28
+version: 1
+updated: 2026-12-28
 ---
 
 # CASE-004 Public Source Register
 
-[Home](../) · [Source documentation](./) · [Milrem investigation](../cases/case-004-milrem-robotics.html)
+[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Assessment](../cases/case-004-milrem-robotics.html)
 
-**Research in progress · Sources reviewed 15 December 2026**
+**Published 28 December 2026**
 
-This register accompanies the investigation of the Tallinn fire and related Latvian proceedings. Dates below refer to publication. The descriptions distinguish official statements, attributed reporting and wider context. Several accounts draw on the same investigation or intelligence assessment.
+This register accompanies the [Milrem Robotics assessment](../cases/case-004-milrem-robotics.html) covering the Tallinn fire and related Latvian proceedings. Dates below refer to publication. The descriptions distinguish official statements, attributed reporting and wider context. Several accounts draw on the same investigation or intelligence assessment.
 
 <a id="src-026"></a>
 
@@ -20,7 +23,7 @@ This register accompanies the investigation of the Tallinn fire and related Latv
 
 **29 September 2026 · Government statement**
 
-The opening paragraphs attribute commissioning to Russian special services on the basis of KAPO intelligence. The closing chronology gives the detention and handover dates. The statement reports a continuing investigation at publication. It shares its intelligence basis with SRC-041. [Read the original](https://valitsus.ee/en/news/russia-responsible-arson-attack-milrem)
+The opening paragraphs attribute commissioning to Russian special services on the basis of KAPO intelligence. The closing paragraphs describe preliminary indications of commissioning and Milrem’s supply of unmanned ground vehicles to Ukraine. The chronology gives the detention and handover dates. The statement reports a continuing investigation at publication. It shares its intelligence basis with SRC-041. [Read the original](https://valitsus.ee/en/news/russia-responsible-arson-attack-milrem)
 
 <a id="src-038"></a>
 
@@ -36,7 +39,7 @@ The opening account describes the fire and reports no injuries. The prosecutor g
 
 **20 August 2026 · Investigative announcement**
 
-The opening chronology dates the Latvian proceedings to 16 August and the detentions to 17–18 August. VDD reports examining seized data storage devices. Their contents and any findings about communication or compensation remain undisclosed in this release. [Read the original](https://vdd.gov.lv/en/news/press-releases/vdd-detains-three-latvian-citizens-on-suspicion-of-arson-in-estonia)
+The opening chronology dates the Latvian proceedings to 16 August and the detentions to 17–18 August. VDD reports seizing objects potentially used to start the fire and examining data storage devices. Their contents and any findings about communication or compensation remain undisclosed in this release. [Read the original](https://vdd.gov.lv/en/news/press-releases/vdd-detains-three-latvian-citizens-on-suspicion-of-arson-in-estonia)
 
 <a id="src-040"></a>
 
@@ -52,7 +55,7 @@ In the opening paragraphs, state prosecutor Gardi Anderson describes questioning
 
 **Publication date unconfirmed · Agency assessment**
 
-The first three paragraphs describe KAPO’s assessment of deliberate arson commissioned by Russian security services. KAPO cites intelligence analysis and partner cooperation. The public account leaves the specific service, intermediaries and participants’ knowledge unresolved. [Read the original](https://kapo.ee/en/content/attribution-milrem-arson-attack-russian-security-services/)
+The first three paragraphs describe KAPO’s assessment of deliberate arson commissioned by Russian security services. KAPO cites intelligence analysis and partner cooperation. The public account leaves the specific service, intermediaries and participants’ knowledge unresolved. [Read the original](https://kapo.ee/en/media/attribution-milrem-arson-attack-russian-security-services/)
 
 <a id="src-042"></a>
 
