@@ -4,8 +4,8 @@ title: "Marywilska 44 Fire: Assessing Deliberate Ignition, Advance Tasking and R
 case_id: CASE-002
 case_status: "Provisionally Assessed — Pending External Records"
 published: 2026-11-24
-updated: 2026-12-14
-version: 2
+updated: 2026-12-28
+version: 3
 evidence_cutoff: 2026-11-20
 correspondence_status_as_of: 2026-11-24
 ---
@@ -16,7 +16,7 @@ correspondence_status_as_of: 2026-11-24
 
 [Home](../) · [Investigations](./) · [Methodology](../methodology.html) · [Source register](../references/case-002-marywilska-44.html)
 
-**Published 24 November 2026 · Version 2 · Updated 14 December 2026**
+**Published 24 November 2026 · Version 3 · Updated 28 December 2026**
 
 ## Intelligence question and scope
 
@@ -24,10 +24,10 @@ What does the record establish about the cause of the 12 May 2024 fire at Warsaw
 
 ## Key judgments
 
-- **Moderate confidence — Deliberate ignition is the best-supported explanation.** Polish prosecutors describe the fire as arson, and RDC reported that an expert opinion concluded it was deliberately set. The underlying opinion, origin analysis and evaluation of alternative causes remain unavailable. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-017](../references/case-002-marywilska-44.html#src-017)
-- **Moderate confidence — D. B. likely received the filming assignment before the fire.** Prosecutors date the instruction to 11 May and report that it specified an anticipated time for the fire. Written reasons in a related case describe an assignment to film a Warsaw shopping-center fire whose location is redacted. The date, approximate timing and role support identifying the incident as Marywilska 44. The original instruction remains unavailable. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029)
-- **Low confidence — Knowing acceptance of a role in a deliberate burning remains unresolved.** The reported timing supports an inference of foreknowledge. The wording of the instruction and D. B.’s response would help distinguish awareness of planned arson from an advance assignment given with limited information. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-029](../references/case-002-marywilska-44.html#src-029)
-- **Moderate confidence — Russian-intelligence direction through intermediaries is provisionally favored at the operation level.** Polish prosecutors explicitly attribute direction to Russian intelligence. The related court reasons describe recruitment and allocation of tasks by intermediaries, including direction of the network by a Russia-based individual. The specific service and the command link to whoever started the fire remain unresolved. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029)
+- **Moderate confidence — Deliberate ignition.** The reported expert conclusion and the advance filming instruction favor arson. RDC relays a conclusion disclosed by prosecutors, who also supply the instruction date. We lack the expert reasoning and original communications. The judgment holds without assuming Russian sponsorship. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-017](../references/case-002-marywilska-44.html#src-017)
+- **Moderate confidence — Advance filming assignment.** Prosecutors date the instruction to 11 May and say it predicted a time for the fire. Related court findings describe a matching assignment at a redacted location. They do not establish when D. B. received the instruction. We base this judgment on the chronology alone, without assuming deliberate ignition. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029)
+- **Moderate confidence — Inferred knowledge.** D. B. likely understood that the fire was planned. He had recently participated in the Vilnius arson, and the same intermediaries reportedly gave him an anticipated time to film. We have **low confidence** that he already understood the plan when he agreed to film. Without the original exchange, we cannot determine when he drew that inference. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-029](../references/case-002-marywilska-44.html#src-029)
+- **Moderate confidence — Russian commissioning.** We assess that Russian intelligence commissioned the operation through intermediaries. The evidence connects network leadership more clearly to filming than to ignition. The specific service, command chain to the person who started the fire and degree of intermediary autonomy remain unresolved. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029)
 
 ## Chronology and evidentiary status
 
@@ -57,7 +57,7 @@ The related court reasons describe a Warsaw shopping-center assignment. The loca
 
 ### Direction and individual responsibility
 
-The court’s account of who assigned work helps explain how a filming instruction could pass through intermediaries. The prosecution supplies the explicit attribution to Russian intelligence. The distinction matters because a person based in Russia can coordinate a network without the record disclosing who directed that person. The available evidence also leaves open whether the same intermediaries controlled both filming and ignition. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029) · [SRC-031](../references/case-002-marywilska-44.html#src-031)
+Polish prosecutors provide the strongest evidence of Russian intelligence direction. The judicial account describes a Russia-based coordinator and the allocation of assignments. Without the official attribution, those facts would leave open whether the network acted autonomously. The Vilnius assessment draws on overlapping evidence and cannot independently corroborate sponsorship here. Separate chains for filming and ignition remain possible. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029) · [SRC-031](../references/case-002-marywilska-44.html#src-031)
 
 ## Alternative explanations
 
@@ -88,6 +88,7 @@ The court’s account of who assigned work helps explain how a filming instructi
 
 ## Revision history
 
+- **28 December 2026 · Version 3.** Distinguished inferred knowledge from knowledge at acceptance. Clarified the evidence for ignition, advance tasking and Russian commissioning, including overlap with Vilnius. This revision reassesses the existing record. The evidence cutoff is unchanged.
 - **14 December 2026 · Version 2.** Added a chronology, analysis of competing explanations, source limitations and document locators. The evidence cutoff and confidence judgments are unchanged.
 - **24 November 2026 · Version 1.** Initial provisional assessment.
 
