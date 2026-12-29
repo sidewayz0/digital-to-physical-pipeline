@@ -10,7 +10,7 @@ updated: 2026-12-29
 
 # Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
 
-**COMP-001 | Comparative intelligence assessment | Version 2**
+**COMP-001 · Comparative intelligence assessment · Version 2**
 
 [Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Source register](../references/comp-001-poland-lithuania.html)
 
