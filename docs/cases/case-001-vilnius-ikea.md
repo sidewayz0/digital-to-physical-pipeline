@@ -5,13 +5,13 @@ case_id: CASE-001
 case_status: "Provisionally Assessed — Pending External Records"
 published: 2026-11-17
 evidence_cutoff: 2026-11-20
-updated: 2026-11-20
-version: 2
+updated: 2026-12-28
+version: 3
 ---
 
 # Vilnius IKEA Arson: Assessing Digital Coordination and Russian-Intelligence Direction
 
-**CASE-001 | Intelligence assessment | Updated 20 November 2026**  
+**CASE-001 | Intelligence assessment | Published 17 November 2026 · Version 3 · Updated 28 December 2026**  
 **Case status: Provisionally Assessed — Pending External Records**
 
 [Home](../) · [Investigations](./) · [Methodology](../methodology.html)
@@ -24,11 +24,11 @@ This report examines the Vilnius operation, with related Polish activity and pla
 
 ## Key judgments
 
-- **High confidence:** A fire occurred at Vilnius IKEA on 9 May 2024, and D. B. participated in the arson. This judgment rests primarily on the court’s authoritative reported finding of participation within a terrorist group. The full reasons and exhibits remain unavailable for independent inspection.[^court][^police]
-- **Moderate confidence:** Digital communications connected reconnaissance, instructions and operational documentation within an organized intermediary arrangement. This reconstruction draws on official investigative accounts and related Polish judicial findings; the project has not authenticated the exchanges or recordings.[^lt][^pl26][^plreasons]
-- **Low confidence / insufficient evidence:** Expected compensation may have contributed to D. B.’s initial acceptance. A court describes a promised cash amount and a later vehicle transfer. The effect on initial acceptance, predominant motive and actual cash receipt remain unresolved.[^lt][^onet][^plreasons]
-- **Moderate confidence:** The network responsible for the Vilnius attack operated under Russian-intelligence direction. This assessment relies primarily on explicit Polish prosecutorial attribution and Lithuania’s broader attribution of action in Russian military/security interests. The specific service and control over individual tasks remain unresolved.[^pl25][^pl26][^lt]
-- **Not established:** The reviewed public record supplies no operation-specific indicator available before 9 May 2024 that could plausibly have alerted an outside researcher. This bounded finding does not establish that warning was impossible or that investigators lacked earlier information.
+- **High confidence** that the Vilnius IKEA fire on 9 May 2024 was deliberate and D. B. participated in the arson. Police reporting establishes the fire. The Lithuanian court’s announcement and confirmation of finality carry the most weight for participation. Related Polish findings draw on Lithuanian evidence. The full Lithuanian reasons and exhibits remain unavailable.[^police][^court][^finality][^plreasons]
+- **Moderate confidence** that digital communications supported reconnaissance, tasking, guidance and reporting. The Polish court describes instructions to obtain phones and install an application, followed by reconnaissance reports and transmission of footage. The platform, original exchanges and initial recruitment channel remain unverified.[^lt][^pl26][^plreasons]
+- **Moderate confidence** that expected compensation contributed to D. B.’s initial agreement. The Polish court describes an offer and acceptance at the same meeting. A subsequent vehicle transfer supports the existence of a compensation arrangement. The precise terms, cash receipt and predominant motive remain unresolved.[^lt][^onet][^plreasons]
+- **Moderate confidence** that Russian intelligence commissioned the Vilnius arson through intermediaries. Polish prosecutors explicitly attribute network direction to Russian intelligence. Lithuanian prosecutors describe action in Russian military and security interests. The judicial findings support organized direction from Russia but do not establish intelligence affiliation.[^pl25][^pl26][^lt][^plreasons]
+- **Public warning remains unestablished.** We found no publicly accessible information before 9 May 2024 that would have provided a credible basis for anticipating this attack. Later disclosures document preparatory activity without establishing whether outsiders could have recognized it at the time. Authorities may have held other information.
 
 Confidence describes the strength and limitations of the evidentiary basis for each judgment. It is not a numerical probability, a count of publications, or confidence in every detail contained in a cited source.
 
@@ -66,13 +66,13 @@ Lithuanian prosecutors report a €10,000 agreement for attacks in Lithuania and
 
 The New Yorker attributes bullying to an unnamed acquaintance and describes D. B.’s fear in a later-assignment context. These are reported accounts; their underlying statements and influence on initial acceptance remain unverified.[^ny]
 
-Financial incentive and pressure could coexist. Neither is established as the predominant motive, and no participant-specific evidence of ideological commitment has been identified. The operation’s attributed political purpose is not evidence of D. B.’s personal beliefs. Pressure is retained as a reported alternative, without assigning it equal support merely because it is possible.
+The timing of the offer and acceptance provides the strongest evidence about the initial decision. The later reward alone cannot explain that decision. Financial incentives and pressure could coexist. The record does not establish which motive predominated or show that D. B. shared the political aims attributed to the operation.[^plreasons][^ny]
 
 ### Russian direction and intermediary autonomy
 
 Lithuania’s Russian-interest formulation and Poland’s explicit direction attribution have different evidentiary scopes. Their combined weight supports our moderate-confidence network judgment. The Polish reasons describe O. V. directing activities from Russia, S. C. recruiting and assigning tasks, and other members handling logistics and support. That finding strengthens the intermediary reconstruction. Establishing intelligence-service affiliation still requires evidence connecting the network to a service.[^lt][^pl25][^pl26][^plreasons]
 
-Close service control and substantial intermediary discretion can coexist. The available record does not resolve target selection, delegation or control over each task. A privately motivated criminal operation without Russian direction is less supported by the reviewed accounts, principally because of official attribution, but has not been conclusively excluded through independent examination of the underlying command evidence.
+Without the official attribution, the organizational evidence would leave us unable to distinguish Russian intelligence commissioning from autonomous criminal direction. The related Marywilska investigation shares evidence with this case and adds no independent confirmation. The record leaves open who selected targets, which service was involved and how much discretion intermediaries exercised.[^pl25][^pl26][^plreasons]
 
 ## Source quality and unresolved issues
 
@@ -80,7 +80,7 @@ Court adjudication supplies an authoritative basis for participation; it must no
 
 | Issue | Treatment in this report |
 | --- | --- |
-| Payment currency, unit and allocation | €10,000 agreement versus $10,000 per action remains open; neither conversion nor reconciliation is assumed. Financial influence remains low confidence. |
+| Payment currency, unit and allocation | €10,000 agreement versus $10,000 per action remains open; neither conversion nor reconciliation is assumed. The disagreement limits confidence in the terms. The offer and acceptance still support financial influence. |
 | Timed mechanism versus remote capability | Actual trigger unverified; contradiction not established. No remote operator identified.[^lt][^pl26] |
 | Specific Russian service | Unresolved; no GRU/GU, FSB or SVR command finding made. |
 | Lithuanian finality and underlying records | Entry into force confirmed on 29 January 2026. Operative part, full reasons and underlying exhibits remain unavailable.[^finality] |
@@ -97,6 +97,7 @@ The case supports analysis of digital tasking and coordination within one detect
 
 ## Revision history
 
+- **28 December 2026 · Version 3.** Raised confidence in financial incentives as a contributing factor from low to moderate. Clarified participation, digital coordination, dependence on official attribution and the limits of public warning. This revision reassesses the existing record. The evidence cutoff is unchanged.
 - **20 November 2026, version 2.** Added court-confirmed Lithuanian finality and the related Polish judgment and reasons. Updated chronology, source dependence and collection gaps. Confidence judgments and provisional status were retained.
 - **17 November 2026, version 1.** Initial publication.
 
