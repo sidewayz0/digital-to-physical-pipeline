@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="403" viewBox="0 0 480 403" role="img" aria-labelledby="title desc">
+<title id="title">Two participants, three incidents</title><desc id="desc">D. B. appears in Vilnius and Marywilska. Vitalij S. appears in Chełm. No relationship between the two participants is established.</desc>
+<g font-family="Arial, Helvetica, Liberation Sans, sans-serif">
+<rect x="0" y="0" width="480" height="403" rx="0" fill="#ffffff"/>
+<rect x="0" y="0" width="480" height="5" rx="0" fill="#00665e"/>
+<rect x="0" y="5" width="480" height="398" rx="0" fill="#fafcfc"/>
+<path d="M0 402 L480 402" stroke="#c5d2d7" stroke-width="2" fill="none"/>
+<text x="18" y="32" font-size="14" font-weight="700" fill="#00665e" text-anchor="start">FIG. 02   /   PARTICIPANT ROLES</text>
+<text x="462" y="32" font-size="14" font-weight="700" fill="#415b6a" text-anchor="end">COMP-001</text>
+<text x="18" y="65" font-size="23" font-weight="700" fill="#132f41" text-anchor="start">Two participants, three incidents</text>
+<text x="18" y="101" font-size="14" font-weight="700" fill="#415b6a" text-anchor="start">PARTICIPANT</text>
+<text x="185" y="101" font-size="14" font-weight="700" fill="#415b6a" text-anchor="start">INCIDENT AND REPORTED ROLE</text>
+<rect x="18" y="162" width="114" height="51" rx="6" fill="#132f41"/>
+<text x="75" y="194" font-size="20" font-weight="700" fill="white" text-anchor="middle">D. B.</text>
+<path d="M132 188 L157 188" stroke="#00665e" stroke-width="3" fill="none"/>
+<path d="M157 146 L157 230" stroke="#00665e" stroke-width="3" fill="none"/>
+<path d="M157 146 L185 146" stroke="#00665e" stroke-width="3" fill="none"/>
+<circle cx="157" cy="146" r="4" fill="#00665e"/>
+<rect x="185" y="113" width="277" height="66" rx="5" fill="#e0f1ec"/>
+<text x="199" y="141" font-size="19" font-weight="700" fill="#132f41" text-anchor="start">Vilnius IKEA</text>
+<text x="199" y="164" font-size="17" font-weight="400" fill="#415b6a" text-anchor="start">Arson and filming</text>
+<path d="M157 230 L185 230" stroke="#00665e" stroke-width="3" fill="none"/>
+<circle cx="157" cy="230" r="4" fill="#00665e"/>
+<rect x="185" y="197" width="277" height="66" rx="5" fill="#e0f1ec"/>
+<text x="199" y="225" font-size="19" font-weight="700" fill="#132f41" text-anchor="start">Marywilska 44</text>
+<text x="199" y="248" font-size="17" font-weight="400" fill="#415b6a" text-anchor="start">Assigned to film</text>
+<path d="M18 278 L462 278" stroke="#c5d2d7" stroke-width="1" fill="none"/>
+<rect x="18" y="302" width="114" height="51" rx="6" fill="#132f41"/>
+<text x="75" y="334" font-size="20" font-weight="700" fill="white" text-anchor="middle">Vitalij S.</text>
+<path d="M132 328 L185 328" stroke="#00665e" stroke-width="3" fill="none"/>
+<rect x="185" y="295" width="277" height="66" rx="5" fill="#e0f1ec"/>
+<text x="199" y="323" font-size="19" font-weight="700" fill="#132f41" text-anchor="start">Chełm warehouse</text>
+<text x="199" y="346" font-size="17" font-weight="400" fill="#415b6a" text-anchor="start">Filmed for reconnaissance</text>
+<text x="240" y="388" font-size="16" font-weight="700" fill="#415b6a" text-anchor="middle">Network independence remains unresolved.</text>
+</g>
+</svg>
