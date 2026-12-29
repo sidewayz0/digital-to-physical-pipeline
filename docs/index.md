@@ -32,9 +32,10 @@ The report assesses Telegram recruitment and tasking, payment for reconnaissance
 
 ### CASE-004 — Milrem Robotics, Tallinn (2026)
 
-**Research in progress · Assessment pending**
+**Research status:** Provisionally Assessed — Pending External Records  
+**Public report:** [Read the assessment](cases/case-004-milrem-robotics.html) — published 28 December 2026
 
-[Case overview](cases/case-004-milrem-robotics.html) · [Source register](references/case-004-milrem-robotics.html)
+The assessment examines the Tallinn fire and Latvia’s handover of three suspects. It explains why Russian commissioning is assessed with moderate confidence and why the available evidence leaves recruitment and payment unresolved.
 
 ## Explore the research
 
