@@ -20,6 +20,7 @@ This repository is the **public research publication**, not the underlying priva
 | CASE-002 — Marywilska 44 Shopping Center Fire (2024) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-002-marywilska-44.md) — updated 28 December 2026 |
 | CASE-003 — Chełm Warehouse Sabotage Preparation (2025) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-003-chelm-warehouse.md) — updated 28 December 2026 |
 | CASE-004 — Milrem Robotics, Tallinn (2026) | **Provisionally Assessed — Pending External Records** | [Read report](docs/cases/case-004-milrem-robotics.md) — published 28 December 2026 |
+| CASE-005 — Warsaw OBI Arson (2024) | **Research in progress** | [Case overview](docs/cases/case-005-warsaw-obi.md) |
 
 CASE-001, CASE-002, CASE-003 and CASE-004 are published as provisional assessments with explicit confidence statements, public citations, and unresolved evidence gaps.
 
