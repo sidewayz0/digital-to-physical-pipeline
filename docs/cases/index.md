@@ -41,8 +41,13 @@ The fire and cross-border detentions are documented. The recruitment channel, fi
 
 [Case overview](case-005-warsaw-obi.html)
 
-## Future comparative assessments
+## Comparative assessments
 
-Cross-case analysis of recruitment, reconnaissance, tasking, and physical operations will be considered after underlying case records and claims have been sufficiently evaluated.
+### COMP-001 — Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
+
+**Provisional comparative assessment · Version 1**  
+[Read the assessment](../comparisons/comp-001-poland-lithuania.html)
+
+Three incidents, two participants and an unresolved number of networks. The comparison examines where the evidence for digital recruitment, paid assignments and foreign intelligence commissioning overlaps.
 
 [Back to homepage](../)
