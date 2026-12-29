@@ -12,19 +12,19 @@ This page lists published assessments and investigations in progress. Each entry
 ## CASE-001 — Vilnius IKEA Arson (2024)
 
 **Status:** Provisionally Assessed — Pending External Records  
-**Publication:** [Read the assessment](case-001-vilnius-ikea.html) — updated 20 November 2026
+**Publication:** [Read the assessment](case-001-vilnius-ikea.html) — updated 28 December 2026
 
 The report distinguishes adjudicated facts, reported evidence, assessments, and outstanding records. Its provisional assessment will be maintained unless subsequent review warrants a change.
 
 ## CASE-002 — Marywilska 44 Shopping Center Fire (2024)
 
 **Status:** Provisionally Assessed — Pending External Records  
-**Publication:** [Read the assessment](case-002-marywilska-44.html) — updated 14 December 2026
+**Publication:** [Read the assessment](case-002-marywilska-44.html) — updated 28 December 2026
 
 ## CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
 **Status:** Provisionally Assessed — Pending External Records  
-**Publication:** [Read the assessment](case-003-chelm-warehouse.html) — updated 14 December 2026
+**Publication:** [Read the assessment](case-003-chelm-warehouse.html) — updated 28 December 2026
 
 The conviction is documented. A discrepancy in court docket references leaves finality unconfirmed.
 
