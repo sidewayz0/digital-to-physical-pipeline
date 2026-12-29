@@ -12,23 +12,23 @@ How do online contacts lead to reconnaissance or sabotage? Each investigation ex
 ### CASE-001 — Vilnius IKEA Arson (2024)
 
 **Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-001-vilnius-ikea.html) — updated 20 November 2026
+**Public report:** [Read the assessment](cases/case-001-vilnius-ikea.html) — updated 28 December 2026
 
 The report assesses participation, digital coordination, compensation, and Russian-intelligence direction. It distinguishes judicial findings from investigative accounts and identifies the records needed to resolve remaining uncertainties.
 
 ### CASE-002 — Marywilska 44 Shopping Center Fire (2024)
 
 **Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — updated 14 December 2026
+**Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — updated 28 December 2026
 
 The report assesses whether the fire was deliberately set, whether a filming assignment preceded it, and what the evidence supports about Russian-intelligence direction. It identifies the forensic and court records that could resolve those questions.
 
 ### CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 
 **Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — updated 14 December 2026
+**Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — updated 28 December 2026
 
-The report assesses Telegram recruitment and tasking, payment for reconnaissance, and why the intended warehouse fire did not occur. It documents the conviction and explains why the available evidence is insufficient to independently assess foreign-intelligence sponsorship.
+The Chełm assessment examines Telegram recruitment and paid reconnaissance. It finds moderate support for foreign intelligence commissioning. The responsible state and the effect of investigators’ intervention remain unresolved.
 
 ### CASE-004 — Milrem Robotics, Tallinn (2026)
 
