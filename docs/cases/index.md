@@ -35,6 +35,12 @@ The conviction is documented. A discrepancy in court docket references leaves fi
 
 The fire and cross-border detentions are documented. The recruitment channel, financial incentives and connections to earlier networks remain unresolved.
 
+## CASE-005 — Warsaw OBI Arson (2024)
+
+**Research in progress · Assessment pending**
+
+[Case overview](case-005-warsaw-obi.html)
+
 ## Future comparative assessments
 
 Cross-case analysis of recruitment, reconnaissance, tasking, and physical operations will be considered after underlying case records and claims have been sufficiently evaluated.
