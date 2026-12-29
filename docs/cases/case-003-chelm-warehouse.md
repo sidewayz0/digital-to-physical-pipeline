@@ -5,8 +5,8 @@ case_id: CASE-003
 case_status: "Provisionally Assessed — Pending External Records"
 evidence_cutoff: 2026-12-01
 published: 2026-12-14
-version: 2
-updated: 2026-12-14
+version: 3
+updated: 2026-12-28
 ---
 
 # Chełm Warehouse: Telegram Recruitment, Paid Reconnaissance and the Limits of Attribution
@@ -15,7 +15,7 @@ updated: 2026-12-14
 
 [Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Source register](../references/case-003-chelm-warehouse.html)
 
-**Published 14 December 2026 · Version 2 · Updated 14 December 2026**
+**Published 14 December 2026 · Version 3 · Updated 28 December 2026**
 
 ## Intelligence question and scope
 
@@ -23,11 +23,11 @@ How did online contact lead to paid reconnaissance in Chełm, Poland? What expla
 
 ## Key judgments
 
-- **Moderate confidence — Recruitment and tasking.** Vitalij S. was recruited and instructed through Telegram and carried out the reconnaissance. The channel used for the first approach remains unresolved. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-035](../references/case-003-chelm-warehouse.html#src-035)
-- **Moderate confidence — Payment receipt.** Vitalij S. received payment for the work. Whether expected payment materially influenced his decision to accept remains unresolved. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-035](../references/case-003-chelm-warehouse.html#src-035) · [SRC-036](../references/case-003-chelm-warehouse.html#src-036)
-- **Moderate confidence — Nonexecution.** The intended warehouse arson did not occur. Whether intervention by Poland’s Internal Security Agency (ABW) was decisive remains unresolved. [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-034](../references/case-003-chelm-warehouse.html#src-034)
-- **High confidence — Conviction.** On 28 September 2026, Lublin Regional Court convicted Vitalij S. of preparation for sabotage on behalf of foreign intelligence. [SRC-034](../references/case-003-chelm-warehouse.html#src-034) · [SRC-037](../references/case-003-chelm-warehouse.html#src-037)
-- **Insufficient evidence to independently assess foreign-intelligence sponsorship.** The available records do not establish the chain from the immediate commissioner to a specific intelligence service for independent review. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-034](../references/case-003-chelm-warehouse.html#src-034) · [SRC-037](../references/case-003-chelm-warehouse.html#src-037)
+- **Moderate confidence — Recruitment and tasking.** Telegram facilitated Vitalij S.’s recruitment and instructions for physical reconnaissance. ABW provides the clearest evidence for recruitment. The initial approach remains unresolved. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-035](../references/case-003-chelm-warehouse.html#src-035)
+- **Moderate confidence — Payment receipt.** Vitalij S. received cryptocurrency compensation for reconnaissance and reporting. Transaction records and the timing of any offer remain unavailable. We cannot determine whether expected payment affected his decision to accept. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-035](../references/case-003-chelm-warehouse.html#src-035) · [SRC-036](../references/case-003-chelm-warehouse.html#src-036)
+- **High confidence — Nonexecution.** The intended warehouse arson did not occur. Prosecutors explicitly report that outcome. Poland’s Internal Security Agency (ABW) reports disrupting preparations. The accounts share an investigation and leave unresolved whether intervention was decisive. [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-034](../references/case-003-chelm-warehouse.html#src-034)
+- **High confidence — Conviction.** The court’s operative judgment documents the 28 September 2026 conviction of Vitalij S. by Lublin Regional Court for preparing sabotage on behalf of foreign intelligence. A docket discrepancy leaves first-instance finality likely but unconfirmed. [SRC-034](../references/case-003-chelm-warehouse.html#src-034) · [SRC-037](../references/case-003-chelm-warehouse.html#src-037)
+- **Moderate confidence — Foreign intelligence commissioning.** We assess that a foreign intelligence service commissioned the reconnaissance. The conviction carries the most weight. The evidence is insufficient to attribute the assignment to Russia or identify the responsible state, service or chain of command. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-034](../references/case-003-chelm-warehouse.html#src-034) · [SRC-037](../references/case-003-chelm-warehouse.html#src-037)
 
 ## Chronology and evidentiary status
 
@@ -46,7 +46,7 @@ How did online contact lead to paid reconnaissance in Chełm, Poland? What expla
 
 ### Recruitment and the first approach
 
-ABW explicitly describes recruitment and instructions through Telegram. The prosecution describes Telegram contact with an unidentified person and subsequent physical reconnaissance. The strongest link between the online exchange and activity in Chełm is the reported completion and transfer of the requested recording. The account of the judge’s remarks supports the filming and transfer. It sheds little light on how the parties first met. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-035](../references/case-003-chelm-warehouse.html#src-035)
+Without ABW’s account, Telegram contact followed by reconnaissance could also reflect instructions issued after an agreement reached elsewhere. The original messages are unavailable. ABW explicitly describes recruitment and instructions through Telegram. The prosecution describes Telegram contact with an unidentified person and subsequent physical reconnaissance. The strongest link between the online exchange and activity in Chełm is the reported completion and transfer of the requested recording. The account of the judge’s remarks supports the filming and transfer. It sheds little light on how the parties first met. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-035](../references/case-003-chelm-warehouse.html#src-035)
 
 ### Payment and the decision to participate
 
@@ -56,11 +56,11 @@ The timing of an offer matters more to the question of motive than the precision
 
 ### Nonexecution and the role of ABW
 
-The prosecution reports that another person received a subsequent assignment. This separates the end of Vitalij S.’s reported role from the point when the plan itself ended. ABW credits its intervention with disrupting preparations. The month between the reported filming and detention leaves a central question unanswered. Was anyone still expected to act when investigators intervened? Without that chronology, the report of no fire supports a firmer judgment about the outcome than about its cause. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-034](../references/case-003-chelm-warehouse.html#src-034)
+The conviction concerns preparation. It cannot establish what the later assignee did. [SRC-037](../references/case-003-chelm-warehouse.html#src-037) The prosecution reports that another person received a subsequent assignment. This separates the end of Vitalij S.’s reported role from the point when the plan itself ended. ABW credits its intervention with disrupting preparations. The month between the reported filming and detention leaves a central question unanswered. Was anyone still expected to act when investigators intervened? Without that chronology, the report of no fire supports a firmer judgment about the outcome than about its cause. [SRC-032](../references/case-003-chelm-warehouse.html#src-032) · [SRC-033](../references/case-003-chelm-warehouse.html#src-033) · [SRC-034](../references/case-003-chelm-warehouse.html#src-034)
 
 ### Conviction and sponsorship
 
-The court imposed three years and five months for sabotage preparation. The aggregate sentence of three years and six months includes a separate drug-possession conviction. The operative judgment records the outcome. Without written reasons or underlying exhibits, an independent reader cannot evaluate how the court linked the assignment to foreign intelligence. Prosecutors reported a separate inquiry into the commissioner. Shared use of Telegram offers little basis for linking this case to other operations. [SRC-034](../references/case-003-chelm-warehouse.html#src-034) · [SRC-037](../references/case-003-chelm-warehouse.html#src-037)
+The reported payment, reconnaissance and onward assignment support external direction. Those activities alone could also fit an autonomous criminal operation. The conviction shifts our assessment toward foreign intelligence involvement, even though the court and investigators may have relied on the same evidence. The court imposed three years and five months for sabotage preparation. The aggregate sentence of three years and six months includes a separate drug-possession conviction. The operative judgment records the outcome. Without written reasons or underlying exhibits, an independent reader cannot evaluate how the court linked the assignment to foreign intelligence. Prosecutors reported a separate inquiry into the commissioner. Shared use of Telegram offers little basis for linking this case to other operations. [SRC-034](../references/case-003-chelm-warehouse.html#src-034) · [SRC-037](../references/case-003-chelm-warehouse.html#src-037)
 
 ## Alternative explanations
 
@@ -91,6 +91,7 @@ Prosecutors described the judgment as nonfinal on 29 September 2026. Subsequent 
 
 ## Revision history
 
+- **28 December 2026 · Version 3.** Raised confidence in nonexecution from moderate to high and in foreign intelligence commissioning from insufficient evidence to moderate. Clarified the limits of attribution, recruitment and payment evidence. The responsible state remains unresolved. This revision reassesses the existing record. The evidence cutoff is unchanged.
 - **14 December 2026 · Version 2.** Added a chronology, analysis of competing explanations, source limitations and document locators. The evidence cutoff and confidence judgments are unchanged.
 - **14 December 2026 · Version 1.** Initial provisional assessment.
 
