@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: report
 title: "Vilnius IKEA Arson: Assessing Digital Coordination and Russian-Intelligence Direction"
 case_id: CASE-001
 case_status: "Provisionally Assessed — Pending External Records"
@@ -7,14 +7,14 @@ published: 2026-11-17
 evidence_cutoff: 2026-11-20
 updated: 2026-12-28
 version: 3
+series: "Intelligence assessment"
+headline: "Vilnius IKEA Arson"
+subtitle: "Assessing Digital Coordination and Russian-Intelligence Direction"
+strap: "CASE-001 · Provisionally assessed · Pending external records"
+dateline: "Published 17 November 2026 · Version 3 · Updated 28 December 2026"
+related_path: "/references/"
+related_label: "Source register"
 ---
-
-# Vilnius IKEA Arson: Assessing Digital Coordination and Russian-Intelligence Direction
-
-**CASE-001 | Intelligence assessment | Published 17 November 2026 · Version 3 · Updated 28 December 2026**  
-**Case status: Provisionally Assessed — Pending External Records**
-
-[Home](../) · [Investigations](./) · [Methodology](../methodology.html)
 
 ## Intelligence question and scope
 

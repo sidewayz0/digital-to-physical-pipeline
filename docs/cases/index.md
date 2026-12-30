@@ -19,7 +19,7 @@ The report distinguishes adjudicated facts, reported evidence, assessments, and 
 ## CASE-002 — Marywilska 44 Shopping Center Fire (2024)
 
 **Status:** Provisionally Assessed — Pending External Records  
-**Publication:** [Read the assessment](case-002-marywilska-44.html) — updated 28 December 2026
+**Publication:** [Read the assessment](case-002-marywilska-44.html) — updated 30 December 2026
 
 ## CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
 

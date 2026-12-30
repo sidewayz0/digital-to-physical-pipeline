@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>{{ page.title | escape }} · {{ site.title | escape }}</title>
+<link rel="stylesheet" href="{{ '/assets/css/reports.css' | relative_url }}">
+</head>
+<body id="top">
+<header>
+<div class="mast">The Digital-to-Physical Pipeline<span>{{ page.series }}</span></div>
+<nav aria-label="Research navigation">
+<a href="{{ '/' | relative_url }}">Home</a>
+<a href="{{ '/cases/' | relative_url }}">Investigations</a>
+<a href="{{ '/methodology.html' | relative_url }}">Methodology</a>
+{% if page.media_review and page.series != 'Source register' %}<a href="#views">Exhibits</a>{% endif %}
+<a href="{{ page.related_path | relative_url }}">{{ page.related_label }}</a>
+</nav>
+</header>
+<main>
+<div class="label">{{ page.strap | escape }}</div>
+<h1>{{ page.headline | escape }}{% if page.subtitle %}<small>{{ page.subtitle | escape }}</small>{% endif %}</h1>
+<div class="meta">{{ page.dateline | escape }}</div>
+{{ content }}
+</main>
+<footer>The Digital-to-Physical Pipeline<a href="#top">Back to top</a></footer>
+</body>
+</html>

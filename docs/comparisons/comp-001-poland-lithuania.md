@@ -1,26 +1,21 @@
 ---
-layout: default
+layout: report
 title: "Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)"
 assessment_id: COMP-001
 assessment_status: "Provisional"
 version: 3
 published: 2026-12-28
 updated: 2026-12-29
+series: "Comparative assessment"
+headline: "Digital Recruitment, Operational Tasking and Sabotage"
+subtitle: "Poland and Lithuania (2024–2025)"
+strap: "COMP-001 · Provisional · Version 3"
+dateline: "Published 28 December 2026 · Updated 29 December 2026"
+related_path: "/references/comp-001-poland-lithuania.html"
+related_label: "Source register"
 ---
 
-<style>
-figure{margin:24px 0}figure img{display:block;width:100%}figcaption,caption{font-size:13px;line-height:1.45;text-align:left;padding:7px 0;color:#444}small{display:block;font-size:12px;margin-top:4px}table{font-size:13px;line-height:1.45}td,th{vertical-align:top;overflow-wrap:normal;padding:7px 5px}figure,tr{break-inside:avoid}@media(max-width:540px){body{padding:14px}td,th{padding:6px 3px}table{font-size:12px}h1{font-size:23px}}
-table.recordings th:first-child{white-space:nowrap;width:1%;padding-right:12px}
-@media(max-width:400px){td,th{overflow-wrap:break-word}table.recordings th:first-child{padding-right:6px}}
-</style>
-
-# Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
-
-**COMP-001 · Comparative intelligence assessment · Version 3**
-
-[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Source register](../references/comp-001-poland-lithuania.html)
-
-**Published 28 December 2026 · Updated 29 December 2026** · [Jump to the comparison](#comparison)
+[Jump to the comparison](#comparison)
 
 ## Executive summary
 

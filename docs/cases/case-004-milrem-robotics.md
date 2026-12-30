@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: report
 title: "Milrem Robotics, Tallinn — Attribution and the Limits of Recruitment Evidence"
 case_id: CASE-004
 case_status: "Provisionally Assessed — Pending External Records"
@@ -7,15 +7,14 @@ evidence_cutoff: 2026-12-28
 published: 2026-12-28
 version: 1
 updated: 2026-12-28
+series: "Intelligence assessment"
+headline: "Milrem Robotics, Tallinn"
+subtitle: "Attribution and the Limits of Recruitment Evidence"
+strap: "CASE-004 · Provisionally assessed · Pending external records"
+dateline: "Published 28 December 2026 · Version 1 · Updated 28 December 2026"
+related_path: "/references/case-004-milrem-robotics.html"
+related_label: "Source register"
 ---
-
-# Milrem Robotics, Tallinn — Attribution and the Limits of Recruitment Evidence
-
-**CASE-004 | Preliminary intelligence assessment | Provisionally Assessed — Pending External Records**
-
-[Home](../) · [Investigations](./) · [Methodology](../methodology.html) · [Source register](../references/case-004-milrem-robotics.html)
-
-**Published 28 December 2026 · Version 1 · Updated 28 December 2026**
 
 ## Intelligence question and scope
 

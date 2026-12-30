@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: report
 title: "Chełm Warehouse: Telegram Recruitment, Paid Reconnaissance and the Limits of Attribution"
 case_id: CASE-003
 case_status: "Provisionally Assessed — Pending External Records"
@@ -7,15 +7,14 @@ evidence_cutoff: 2026-12-01
 published: 2026-12-14
 version: 3
 updated: 2026-12-28
+series: "Intelligence assessment"
+headline: "Chełm Warehouse"
+subtitle: "Telegram Recruitment, Paid Reconnaissance and the Limits of Attribution"
+strap: "CASE-003 · Provisionally assessed · Pending external records"
+dateline: "Published 14 December 2026 · Version 3 · Updated 28 December 2026"
+related_path: "/references/case-003-chelm-warehouse.html"
+related_label: "Source register"
 ---
-
-# Chełm Warehouse: Telegram Recruitment, Paid Reconnaissance and the Limits of Attribution
-
-**CASE-003 | Preliminary intelligence assessment | Provisionally Assessed — Pending External Records**
-
-[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Source register](../references/case-003-chelm-warehouse.html)
-
-**Published 14 December 2026 · Version 3 · Updated 28 December 2026**
 
 ## Intelligence question and scope
 

@@ -1,26 +1,26 @@
 ---
-layout: default
+layout: report
 title: "Marywilska 44 Fire: Assessing Deliberate Ignition, Advance Tasking and Russian-Intelligence Direction"
 case_id: CASE-002
 case_status: "Provisionally Assessed — Pending External Records"
 published: 2026-11-24
-updated: 2026-12-28
-version: 3
+updated: 2026-12-30
+version: 4
 evidence_cutoff: 2026-11-20
-correspondence_status_as_of: 2026-11-24
+correspondence_status_as_of: 2026-12-30
+media_review: 2026-12-30
+series: "Intelligence assessment"
+headline: "Marywilska 44 Fire"
+subtitle: "Assessing Deliberate Ignition, Advance Tasking and Russian-Intelligence Direction"
+strap: "CASE-002 · Provisionally assessed · Pending external records"
+dateline: "Published 24 November 2026 · Version 4 · Updated 30 December 2026"
+related_path: "/references/case-002-marywilska-44.html"
+related_label: "Source register"
 ---
-
-# Marywilska 44 Fire: Assessing Deliberate Ignition, Advance Tasking and Russian-Intelligence Direction
-
-**CASE-002 | Preliminary intelligence assessment | Provisionally Assessed — Pending External Records**
-
-[Home](../) · [Investigations](./) · [Methodology](../methodology.html) · [Source register](../references/case-002-marywilska-44.html)
-
-**Published 24 November 2026 · Version 3 · Updated 28 December 2026**
 
 ## Intelligence question and scope
 
-What does the record establish about the cause of the 12 May 2024 fire at Warsaw’s Marywilska 44 shopping center, D. B.’s advance knowledge, and who directed the operation? This assessment draws on public reporting and court records held by the researcher, reviewed through 20 November 2026. Confidence describes the strength and limits of the evidence for each judgment.
+What does the record establish about the cause of the 12 May 2024 fire at Warsaw’s Marywilska 44 shopping center, D. B.’s advance knowledge, and who directed the operation? This assessment draws on public reporting and court records held by the researcher, reviewed through 20 November 2026. A separate review of public imagery and correspondence status concluded on 30 December 2026. Confidence describes the strength and limits of the evidence for each judgment.
 
 ## Key judgments
 
@@ -59,6 +59,11 @@ The related court reasons describe a Warsaw shopping-center assignment. The loca
 
 Polish prosecutors provide the strongest evidence of Russian intelligence direction. The judicial account describes a Russia-based coordinator and the allocation of assignments. Without the official attribution, those facts would leave open whether the network acted autonomously. The Vilnius assessment draws on overlapping evidence and cannot independently corroborate sponsorship here. Separate chains for filming and ignition remain possible. [SRC-004](../references/case-002-marywilska-44.html#src-004) · [SRC-005](../references/case-002-marywilska-44.html#src-005) · [SRC-029](../references/case-002-marywilska-44.html#src-029) · [SRC-031](../references/case-002-marywilska-44.html#src-031)
 
+<div class="media-review" markdown="0"><h3 id="views">What the public footage establishes</h3><p>We assess with <strong>high confidence</strong> that multiple views of the fire were publicly available by 05:25 Warsaw time on 12 May 2024 and that accounts redistributed footage that morning. We assess with <strong>moderate confidence</strong> that a public TikTok livestream documented the fire. Its start time relative to the fire service alarm remains unknown.</p><h4 id="fig1">Figure 1 · Two views of the same building</h4><div class="duo"><section><b>Ground level · eWarszawa</b><p>A row of flags appears to the left of the red A. The outlet credits Rolka 80_220 on TikTok. <a href="../references/case-002-marywilska-44.html#src-051">SRC-051</a></p><a href="https://ewarszawa.pl/storage/gallery/554/O189JHGR5r9RuX0JrizLer1V2xIbB7pD_wm.jpg?1715503021">View the published still</a></section><section><b>Elevated view · Remiza</b><p>A red A appears beside the TOLSEN sign. Remiza credits Wawa Hot News 24, consistent with the visible logo. <a href="../references/case-002-marywilska-44.html#src-053">SRC-053</a></p><a href="https://x.com/remizacompl/status/1789547902341107957">Open video · see 00:04</a></section></div><details><summary>Load the two X posts for comparison</summary><p>Opening this panel connects to X. If playback is unavailable, use the links above and below.</p><div class="duo" id="xmedia"></div></details><p>The red A helps compare the two views. The framing differs, and neither image identifies the person who operated the camera. The <a href="https://x.com/AdrianBorecki01/status/1789491992130417143">05:05 post</a> adds two other views, one past industrial equipment and one across a fence toward shop signs. A <a href="https://x.com/AdrianBorecki01/status/1789497097344950288">05:25 follow-up</a> shows fire engines beside the building. <a href="../references/case-002-marywilska-44.html#src-052">SRC-052</a></p><h4 id="fig2">Figure 2 · From the alarm to public circulation</h4><p><strong>12 May 2024 · Warsaw time (CEST)</strong></p><div class="scroll"><table><tr><td>Warsaw time</td><td>Public record</td><td>What it establishes</td></tr><tr><td>About 03:31<span class="bar" style="width:1%"></span></td><td>Fire service alarm (SRC-012)</td><td>Time of notification. Ignition time remains unknown.</td></tr><tr><td>04:46<span class="bar" style="width:24%"></span></td><td>eWarszawa (SRC-051, 058)</td><td>The article credits a TikTok still. A forum reply links the same account. Neither dates the start of filming.</td></tr><tr><td>05:05 and 05:25<span class="bar" style="width:36%"></span></td><td>Borecki posts (SRC-052)</td><td>Different views include an industrial foreground, storefronts and fire appliances. The number of camera operators remains unknown.</td></tr><tr><td>06:30<span class="bar" style="width:57%"></span></td><td>Reply to Borecki (SRC-052, 059)</td><td>Sampled footage carries Miejski Reporter branding.</td></tr><tr><td>08:47<span class="bar" style="width:100%"></span></td><td>Remiza (SRC-053)</td><td>The aerial footage carries the Wawa Hot News 24 logo and the post credits that outlet.</td></tr></table></div><p>Post times are derived from X status identifiers and rounded down to the minute. They date publication. The reviewed samples do not establish whether anyone filmed the moment of ignition or whether any clip came from D. B.</p><p>The Ukrainian outlet ZN.ua included two more X posts in its <a href="../references/case-002-marywilska-44.html#src-060">Russian-language coverage</a> dated 12 May 2024. We could not determine when the embeds were added. Public circulation made later reuse possible. The evidence for D. B.’s assignment comes from separate investigative and judicial records.</p><h4 id="fig3">Figure 3 · How the fire was discussed one year later</h4><p><strong>Otryad Kovpaka · Telegram post 55303 · 12 May 2025, 10:24 UTC</strong></p><details><summary>Load the original Telegram post</summary><p>Opening this panel connects to Telegram. The original may contain offensive language.</p><div id="tgmedia"></div></details><blockquote lang="ru">«…российские спецслужбы якобы подожгли торговый центр в Варшаве.»</blockquote><p><strong>English translation</strong> — “…Russian intelligence services allegedly set fire to a shopping center in Warsaw.”</p><p>The channel uses <em>якобы</em> (“allegedly”) while discussing the proposed closure of Russia’s consulate in Kraków. The post ends with a joke ridiculing the accusation. Its accompanying aerial image shows a burning building beside a parking area. We found no verified frame match to the <a href="https://x.com/remizacompl/status/1789547902341107957">Remiza video</a>. The post establishes what the channel published a year later. It does not identify the photographer or show how the channel obtained the image.</p><p><a href="https://t.me/otryadkovpaka/55303">Original Telegram post</a> · <a href="https://t.me/s/otryadkovpaka?before=55315">Public archive</a> · <a href="../references/case-002-marywilska-44.html#src-061">SRC-061</a></p>
+
+<script>document.querySelectorAll('details').forEach(d=>d.ontoggle=()=>{if(!d.open||d.dataset.loaded)return;d.dataset.loaded='1';let box=d.querySelector('div');let tg=box.id==='tgmedia';for(let id of tg?['55303']:['1789491992130417143','1789547902341107957']){let f=document.createElement('iframe');f.referrerPolicy='no-referrer';f.title=tg?'Otryad Kovpaka post':id.endsWith('143')?'Borecki post':'Remiza post';f.src=tg?'https://t.me/otryadkovpaka/55303?embed=1':'https://platform.twitter.com/embed/Tweet.html?dnt=true&id='+id;box.appendChild(f)}})</script>
+</div>
+
 ## Alternative explanations
 
 - **Accidental ignition.** The reviewed material identifies no specific accidental cause. Conditions that accelerated the spread of the fire could coexist with either explanation. The expert’s evaluation of competing causes would carry more weight than the scale of the loss. [SRC-014](../references/case-002-marywilska-44.html#src-014) · [SRC-017](../references/case-002-marywilska-44.html#src-017)
@@ -77,9 +82,11 @@ Polish prosecutors provide the strongest evidence of Russian intelligence direct
 ### Proceedings at the review cutoff
 
 - **V K 118/25.** On 18 September 2025, the Warsaw-Praga Regional Court convicted three defendants of organized-group participation. Two were also convicted of helping an offender evade criminal responsibility. These convictions concern group and support conduct. Finality and any appeal outcome remain unverified. [SRC-028](../references/case-002-marywilska-44.html#src-028)
-- **V K 91/26 and V K 272/26.** The Warsaw-Praga Regional Court confirmed the parent indictment docket and that D. B.’s case was severed on 12 October 2026 into V K 272/26. The court withheld the two orders in the closed-hearing minutes. As of 24 November 2026, the researcher had no confirmation of the reported 5 November appearance under the severed docket or of its subsequent disposition. [SRC-027](../references/case-002-marywilska-44.html#src-027) · [Hearing report](../references/case-002-marywilska-44.html#hearing-report)
+- **V K 91/26 and V K 272/26.** The Warsaw-Praga Regional Court confirmed the parent indictment docket and that D. B.’s case was severed on 12 October 2026 into V K 272/26. The court withheld the two orders in the closed-hearing minutes. As of 30 December 2026, the researcher had no confirmation of the reported 5 November appearance under the severed docket or of its subsequent disposition. [SRC-027](../references/case-002-marywilska-44.html#src-027) · [Hearing report](../references/case-002-marywilska-44.html#hearing-report)
 
 ## Outstanding collection and reassessment
+
+- An authenticated copy of D. B.’s recording would allow comparison with the publicly circulated footage. Even an exact match would leave the route of transmission open.
 
 - The expert cause opinion or a substantive extract could show the physical basis for deliberate ignition and how alternatives were evaluated.
 - The original filming instruction, response, or attributable testimony could clarify timing and what D. B. understood. Original recording and transmission records could help establish what he did.
@@ -87,6 +94,8 @@ Polish prosecutors provide the strongest evidence of Russian intelligence direct
 - Later docket records could confirm the outcome of the severed proceeding and the finality or appeal status of the September 2025 judgment.
 
 ## Revision history
+
+- **30 December 2026 · Version 4.** Added a chronology of public footage, compared published views and distinguished later Telegram commentary from incident-day reporting. The original judgments remain unchanged.
 
 - **28 December 2026 · Version 3.** Distinguished inferred knowledge from knowledge at acceptance. Clarified the evidence for ignition, advance tasking and Russian commissioning, including overlap with Vilnius. This revision reassesses the existing record. The evidence cutoff is unchanged.
 - **14 December 2026 · Version 2.** Added a chronology, analysis of competing explanations, source limitations and document locators. The evidence cutoff and confidence judgments are unchanged.

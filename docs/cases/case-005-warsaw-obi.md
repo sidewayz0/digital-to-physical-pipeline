@@ -1,16 +1,16 @@
 ---
-layout: default
+layout: report
 title: "CASE-005 — Warsaw OBI Arson (2024)"
 case_id: CASE-005
 case_status: "Research in progress"
 updated: 2026-12-28
+series: "Research in progress"
+headline: "Warsaw OBI Arson (2024)"
+strap: "CASE-005 · Warsaw, Poland"
+dateline: "28 December 2026"
+related_path: "/references/case-005-warsaw-obi.html"
+related_label: "Source register"
 ---
-
-# CASE-005 — Warsaw OBI Arson (2024)
-
-[Home](../) · [Investigations](./) · [Methodology](../methodology.html) · [Source register](../references/case-005-warsaw-obi.html)
-
-**Research in progress · 28 December 2026**
 
 The assessment is pending. This page will host the report when the evidence review is complete.
 
