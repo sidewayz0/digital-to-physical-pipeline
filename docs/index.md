@@ -1,64 +1,50 @@
 ---
-layout: default
+layout: home
 title: Russian Hybrid Operations in Europe
 ---
 
-# Research focus
-
-How do online contacts lead to reconnaissance or sabotage? Each investigation examines the evidence for recruitment, the roles of intermediaries, and any links to Russian intelligence. Attribution is assessed separately for each case.
-
-## Investigations
-
-### CASE-001 — Vilnius IKEA Arson (2024)
-
-**Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-001-vilnius-ikea.html) — updated 28 December 2026
-
-The report assesses participation, digital coordination, compensation, and Russian-intelligence direction. It distinguishes judicial findings from investigative accounts and identifies the records needed to resolve remaining uncertainties.
-
-### CASE-002 — Marywilska 44 Shopping Center Fire (2024)
-
-**Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-002-marywilska-44.html) — updated 30 December 2026
-
-The report assesses whether the fire was deliberately set, whether a filming assignment preceded it, and what the evidence supports about Russian-intelligence direction. It identifies the forensic and court records that could resolve those questions.
-
-### CASE-003 — Chełm Warehouse Sabotage Preparation (2025)
-
-**Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-003-chelm-warehouse.html) — updated 28 December 2026
-
-The Chełm assessment examines Telegram recruitment and paid reconnaissance. It finds moderate support for foreign intelligence commissioning. The responsible state and the effect of investigators’ intervention remain unresolved.
-
-### CASE-004 — Milrem Robotics, Tallinn (2026)
-
-**Research status:** Provisionally Assessed — Pending External Records  
-**Public report:** [Read the assessment](cases/case-004-milrem-robotics.html) — published 28 December 2026
-
-The assessment examines the Tallinn fire and Latvia’s handover of three suspects. It explains why Russian commissioning is assessed with moderate confidence and why the available evidence leaves recruitment and payment unresolved.
-
-### CASE-005 — Warsaw OBI Arson (2024)
-
-**Research in progress · Assessment pending**
-
-[Case overview](cases/case-005-warsaw-obi.html)
-
-## Comparative assessments
-
-### COMP-001 — Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
-
-**Provisional comparative assessment · Version 3**  
-[Read the assessment](comparisons/comp-001-poland-lithuania.html)
-
-Three incidents, two participants and an unresolved number of networks. The comparison examines where the evidence for digital recruitment, paid assignments and foreign intelligence commissioning overlaps.
-
-## Explore the research
-
-- [Investigations](cases/)
-- [Methodology and evidentiary standards](methodology.html)
-- [Source documentation](references/)
-- [About this independent publication](about.html)
-
----
-
-*This is independent open-source research. Published findings include source citations and explicit limitations. The views expressed are the author's alone and are not an institutional position.*
+<div markdown="0">
+<header>
+<div class="mast">The Digital-to-Physical Pipeline<span>Independent research</span></div>
+<nav aria-label="Research navigation"><a href="#cases">Investigations</a><a href="#comparison">Comparative research</a><a href="methodology.html">Methodology</a><a href="references/">Sources</a><a href="about.html">About</a></nav>
+<h1>Russian Hybrid Operations in Europe</h1>
+<p class="deck">How do online contacts lead to reconnaissance or sabotage? We follow the evidence from first contact to the physical act and examine who gave the orders.</p>
+</header>
+<main>
+<article class="lead">
+<div>
+<div class="rubric">Latest revision &nbsp; · &nbsp; CASE-002</div>
+<h2><a href="cases/case-002-marywilska-44.html">Who filmed the fire at Marywilska 44?</a></h2>
+<p>By 05:25 on 12 May 2024, the public could see the Warsaw fire from several angles. Prosecutors say one man had been told to film it the day before. Which images, if any, came from his camera?</p>
+<a class="read" href="cases/case-002-marywilska-44.html">Read the revised assessment</a>
+<time datetime="2026-12-30">30 December 2026 · Version 4</time>
+</div>
+<figure>
+<a href="https://www.gov.pl/web/kwpsp-warszawa/pozar-hali-handlowej-na-ul-marywilskiej-44"><img src="https://www.gov.pl/photo/format/40b1da06-76a8-4468-90fd-3f6b7ff24c4d/resolution/1920x810" alt="Firefighters at the Marywilska 44 shopping center in Warsaw on 12 May 2024."></a>
+<figcaption>Marywilska 44, Warsaw · 12 May 2024<br><a href="https://www.gov.pl/web/kwpsp-warszawa/pozar-hali-handlowej-na-ul-marywilskiej-44">Masovian Provincial State Fire Service</a>. Gallery credited to Tomasz Fijołek and Krzysztof Pisz · <a href="https://creativecommons.org/licenses/by-nc-nd/4.0/">CC BY-NC-ND 4.0</a></figcaption>
+</figure></article>
+<article id="comparison">
+<div class="rubric">Comparative assessment &nbsp; · &nbsp; COMP-001</div>
+<h2><a href="comparisons/comp-001-poland-lithuania.html">What connects Vilnius, Warsaw and Chełm?</a></h2>
+<p>All three cases involved filming. In Chełm, a participant recorded a warehouse before a planned fire. In Vilnius and Warsaw, the cameras captured fires already underway. The strongest evidence for digital recruitment and for Russian commissioning comes from different cases.</p>
+<a class="read" href="comparisons/comp-001-poland-lithuania.html">Compare the evidence across three incidents</a>
+</article>
+<div class="lower">
+<section id="cases"><h2>Investigations</h2>
+<p class="note">Four provisional assessments and one open investigation. Dates beside the cases refer to the incidents.</p>
+<article class="entry"><span>CASE-001</span><div><h3><a href="cases/case-001-vilnius-ikea.html">Vilnius IKEA arson</a></h3><small>Lithuania · 2024</small><p>What do the court records establish about payment and digital coordination?</p></div></article>
+<article class="entry"><span>CASE-002</span><div><h3><a href="cases/case-002-marywilska-44.html">Marywilska 44 shopping center fire</a></h3><small>Poland · 2024</small><p>What did the participant know when he agreed to film the fire?</p></div></article>
+<article class="entry"><span>CASE-003</span><div><h3><a href="cases/case-003-chelm-warehouse.html">Chełm warehouse reconnaissance</a></h3><small>Poland · 2025</small><p>How did a Telegram contact turn into a paid assignment?</p></div></article>
+<article class="entry"><span>CASE-004</span><div><h3><a href="cases/case-004-milrem-robotics.html">Milrem Robotics fire in Tallinn</a></h3><small>Estonia · 2026</small><p>What does the transfer of three suspects from Latvia tell us about recruitment?</p></div></article>
+<article class="entry"><span>CASE-005</span><div><h3><a href="cases/case-005-warsaw-obi.html">Warsaw OBI fire</a></h3><small>Poland · 2024 · Research in progress</small><p>Was public circulation of the footage planned before the fire?</p></div></article>
+<a class="read" href="cases/">View all investigations and their status</a>
+</section>
+<aside><h2>Reading the evidence</h2>
+<p>Confidence applies to individual findings. A court may establish who carried out an assignment while leaving the identity of the person who ordered it unresolved.</p>
+<a href="methodology.html">How we assess confidence</a>
+<a href="references/">Source records and limitations</a>
+<a href="about.html">About the publication</a>
+</aside></div>
+</main>
+<footer><span>Independent open-source research. The views expressed are the author’s alone.</span><a href="#top">Back to top</a></footer>
+</div>
