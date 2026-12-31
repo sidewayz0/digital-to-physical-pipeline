@@ -1,16 +1,16 @@
 ---
-layout: default
+layout: report
 title: "CASE-005 Public Source Register"
 case_id: CASE-005
 case_status: "Research in progress"
 updated: 2026-12-28
+series: "Source register"
+headline: "CASE-005 Public Source Register"
+strap: "Warsaw, Poland"
+dateline: "Research in progress · 28 December 2026"
+related_path: "/cases/case-005-warsaw-obi.html"
+related_label: "Case overview"
 ---
-
-# CASE-005 Public Source Register
-
-[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Warsaw OBI investigation](../cases/case-005-warsaw-obi.html)
-
-**Research in progress · 28 December 2026**
 
 This register covers the 14 April 2024 fire at the OBI store on Radzymińska Street in Warsaw. Six public reports and two court records are listed below. The court records concern other defendants. The investigation is examining whether footage described in the criminal proceedings can be matched to material circulated online.
 

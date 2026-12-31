@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: report
 title: "CASE-004 Public Source Register"
 case_id: CASE-004
 case_status: "Provisionally Assessed — Pending External Records"
@@ -7,13 +7,13 @@ evidence_cutoff: 2026-12-28
 published: 2026-12-28
 version: 1
 updated: 2026-12-28
+series: "Source register"
+headline: "CASE-004 Public Source Register"
+strap: "Tallinn, Estonia"
+dateline: "Published 28 December 2026"
+related_path: "/cases/case-004-milrem-robotics.html"
+related_label: "Read the assessment"
 ---
-
-# CASE-004 Public Source Register
-
-[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Assessment](../cases/case-004-milrem-robotics.html)
-
-**Published 28 December 2026**
 
 This register accompanies the [Milrem Robotics assessment](../cases/case-004-milrem-robotics.html) covering the Tallinn fire and related Latvian proceedings. Dates below refer to publication. The descriptions distinguish official statements, attributed reporting and wider context. Several accounts draw on the same investigation or intelligence assessment.
 

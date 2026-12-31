@@ -1,5 +1,5 @@
 ---
-layout: default
+layout: report
 title: "CASE-003 Public Source Register"
 case_id: CASE-003
 case_status: "Provisionally Assessed — Pending External Records"
@@ -7,13 +7,13 @@ evidence_cutoff: 2026-12-01
 published: 2026-12-14
 version: 1
 updated: 2026-12-14
+series: "Source register"
+headline: "CASE-003 Public Source Register"
+strap: "Chełm, Poland"
+dateline: "Published 14 December 2026"
+related_path: "/cases/case-003-chelm-warehouse.html"
+related_label: "Read the assessment"
 ---
-
-# CASE-003 Public Source Register
-
-[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Assessment](../cases/case-003-chelm-warehouse.html)
-
-**Published 14 December 2026**
 
 This register accompanies the [Chełm warehouse assessment](../cases/case-003-chelm-warehouse.html). The five public sources were accessed on 20 November 2026. The researcher reviewed the court record on 1 December 2026. Several sources describe the same investigation or hearing.
 

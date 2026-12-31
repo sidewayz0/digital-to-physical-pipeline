@@ -1,17 +1,17 @@
 ---
-layout: default
+layout: report
 title: "COMP-001 Public Source Register"
 assessment_id: COMP-001
 version: 3
 published: 2026-12-28
 updated: 2026-12-29
+series: "Source register"
+headline: "COMP-001 Public Source Register"
+strap: "Poland and Lithuania"
+dateline: "Version 3 · Published 28 December 2026 · Updated 29 December 2026"
+related_path: "/comparisons/comp-001-poland-lithuania.html"
+related_label: "Read the assessment"
 ---
-
-# COMP-001 Public Source Register
-
-[Home](../) · [Investigations](../cases/) · [Methodology](../methodology.html) · [Comparative assessment](../comparisons/comp-001-poland-lithuania.html)
-
-**Version 3 · Published 28 December 2026 · Updated 29 December 2026**
 
 These 14 records support the comparison of Vilnius, Marywilska and Chełm. Each source ID links to an existing case register with the original citation or a description of the court record. A source listed in multiple investigations counts once here. Different records can still rely on the same evidence.
 
