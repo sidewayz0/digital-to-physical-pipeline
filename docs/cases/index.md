@@ -41,6 +41,18 @@ The fire and cross-border detentions are documented. The recruitment channel, fi
 
 [Case overview](case-005-warsaw-obi.html)
 
+## CASE-006 — Wrocław Sabotage Preparation (2024)
+
+**Research in progress · Assessment pending**
+
+[Case overview](case-006-wroclaw-sabotage-preparation.html)
+
+## CASE-007 — Vilnius-Origin Parcel Campaign (2024)
+
+**Research in progress · Assessment pending**
+
+[Case overview](case-007-vilnius-parcel-campaign.html)
+
 ## Comparative assessments
 
 ### COMP-001 — Digital Recruitment, Operational Tasking and Sabotage in Poland and Lithuania (2024–2025)
