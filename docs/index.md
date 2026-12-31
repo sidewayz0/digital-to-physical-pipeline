@@ -6,7 +6,7 @@ title: Russian Hybrid Operations in Europe
 <div markdown="0">
 <header>
 <div class="mast">The Digital-to-Physical Pipeline<span>Independent research</span></div>
-<nav aria-label="Research navigation"><a href="#cases">Investigations</a><a href="#comparison">Comparative research</a><a href="methodology.html">Methodology</a><a href="references/">Sources</a><a href="about.html">About</a></nav>
+<nav aria-label="Research navigation"><a href="#cases">Investigations</a><a href="#comparison">Comparative research</a><a href="methodology.html">Methodology</a><a href="references/">Sources</a><a href="https://github.com/sidewayz0/digital-to-physical-pipeline">GitHub</a><a href="about.html">About</a></nav>
 <h1>Russian Hybrid Operations in Europe</h1>
 <p class="deck">How do online contacts lead to reconnaissance or sabotage? We follow the evidence from first contact to the physical act and examine who gave the orders.</p>
 </header>
