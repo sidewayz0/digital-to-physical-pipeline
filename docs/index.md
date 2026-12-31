@@ -31,12 +31,14 @@ title: Russian Hybrid Operations in Europe
 </article>
 <div class="lower">
 <section id="cases"><h2>Investigations</h2>
-<p class="note">Four provisional assessments and one open investigation. Dates beside the cases refer to the incidents.</p>
+<p class="note">Four provisional assessments and three investigations in progress. Dates beside the cases refer to the incidents.</p>
 <article class="entry"><span>CASE-001</span><div><h3><a href="cases/case-001-vilnius-ikea.html">Vilnius IKEA arson</a></h3><small>Lithuania · 2024</small><p>What do the court records establish about payment and digital coordination?</p></div></article>
 <article class="entry"><span>CASE-002</span><div><h3><a href="cases/case-002-marywilska-44.html">Marywilska 44 shopping center fire</a></h3><small>Poland · 2024</small><p>What did the participant know when he agreed to film the fire?</p></div></article>
 <article class="entry"><span>CASE-003</span><div><h3><a href="cases/case-003-chelm-warehouse.html">Chełm warehouse reconnaissance</a></h3><small>Poland · 2025</small><p>How did a Telegram contact turn into a paid assignment?</p></div></article>
 <article class="entry"><span>CASE-004</span><div><h3><a href="cases/case-004-milrem-robotics.html">Milrem Robotics fire in Tallinn</a></h3><small>Estonia · 2026</small><p>What does the transfer of three suspects from Latvia tell us about recruitment?</p></div></article>
 <article class="entry"><span>CASE-005</span><div><h3><a href="cases/case-005-warsaw-obi.html">Warsaw OBI fire</a></h3><small>Poland · 2024 · Research in progress</small><p>Was public circulation of the footage planned before the fire?</p></div></article>
+<article class="entry"><span>CASE-006</span><div><h3><a href="cases/case-006-wroclaw-sabotage-preparation.html">Wrocław sabotage preparation</a></h3><small>Poland · 2024 · Research in progress</small><p>What do court records establish about how the defendant was recruited and who directed the assignment?</p></div></article>
+<article class="entry"><span>CASE-007</span><div><h3><a href="cases/case-007-vilnius-parcel-campaign.html">Vilnius-origin parcel campaign</a></h3><small>Lithuania and other European countries · 2024 · Research in progress</small><p>What do public records establish about recruitment, roles and direction in the cross-border parcel campaign?</p></div></article>
 <a class="read" href="cases/">View all investigations and their status</a>
 </section>
 <aside><h2>Reading the evidence</h2>
