@@ -14,6 +14,7 @@
 <a href="{{ '/' | relative_url }}">Home</a>
 <a href="{{ '/cases/' | relative_url }}">Investigations</a>
 <a href="{{ '/methodology.html' | relative_url }}">Methodology</a>
+{% if page.series == 'Source register' %}<a href="{{ '/references/' | relative_url }}">All sources</a>{% endif %}
 {% if page.media_review and page.series != 'Source register' %}<a href="#views">Exhibits</a>{% endif %}
 <a href="{{ page.related_path | relative_url }}">{{ page.related_label }}</a>
 </nav>
