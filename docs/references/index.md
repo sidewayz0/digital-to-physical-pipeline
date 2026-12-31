@@ -1,17 +1,17 @@
 ---
-layout: default
+layout: publication
+section: sources
+headline: "Source Documentation"
+anchor: source-documentation
 title: Source Documentation
 updated: 2026-11-20
 ---
 
-# Source Documentation
-
-[Home](../) · [Methodology](../methodology.html) · [CASE-001 report](../cases/case-001-vilnius-ikea.html)
-
-- [CASE-002 source register](case-002-marywilska-44.html)
-- [CASE-003 source register](case-003-chelm-warehouse.html)
-- [CASE-004 source register](case-004-milrem-robotics.html)
-- [CASE-005 source register](case-005-warsaw-obi.html) · Research in progress
+- [CASE-001 — Vilnius IKEA arson](#case-001-source-register) · [Read the report](../cases/case-001-vilnius-ikea.html)
+- [CASE-002 — Marywilska 44 shopping center fire](case-002-marywilska-44.html)
+- [CASE-003 — Chełm warehouse reconnaissance](case-003-chelm-warehouse.html)
+- [CASE-004 — Milrem Robotics, Tallinn](case-004-milrem-robotics.html)
+- [CASE-005 — Warsaw OBI fire](case-005-warsaw-obi.html) · Research in progress
 
 ## Comparative source registers
 

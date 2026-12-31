@@ -1,11 +1,10 @@
 ---
-layout: default
+layout: publication
+section: about
+headline: "About the Publication"
+anchor: about-the-publication
 title: About
 ---
-
-# About the Publication
-
-[Home](./)
 
 **Russian Hybrid Operations in Europe** is an independent intelligence research project examining digital recruitment, proxy networks, reconnaissance, and sabotage.
 
@@ -15,4 +14,4 @@ The research draws on public legal, government, intelligence, journalistic, and 
 
 **Independence:** The views and assessments published here are those of the author, not an employer, university, or other institution. This repository does not publish the underlying private working vault.
 
-[Research methodology](methodology.html)
+[Research methodology](methodology.html) · [Investigations](cases/) · [Source documentation](references/)

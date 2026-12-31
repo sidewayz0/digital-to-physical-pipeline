@@ -1,11 +1,10 @@
 ---
-layout: default
+layout: publication
+section: method
+headline: "Research Methodology"
+anchor: research-methodology
 title: Methodology
 ---
-
-# Research Methodology
-
-[Home](./) · [Investigations](cases/) · [Source documentation](references/)
 
 ## Research purpose and scope
 
