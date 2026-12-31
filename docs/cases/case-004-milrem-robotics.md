@@ -45,7 +45,7 @@ How did the people suspected in the 15 August 2026 Tallinn fire become involved,
 
 Latvia’s State Security Service reported seizing data storage devices. The seizure alone establishes neither contact with foreign intelligence nor receipt of instructions. VDD disclosed no messages showing an approach, an offer or an agreement. Even evidence of later messaging would leave open how first contact occurred. [SRC-039](../references/case-004-milrem-robotics.html#src-039)
 
-KAPO’s director discussed money and deception across several cases. A later ERR account describes a Telegram offer involving different people. Neither account establishes a payment or a recruitment channel for Milrem. There is **insufficient evidence** to determine whether anyone offered or paid compensation or whether expected payment influenced participation. The reviewed sources establish no individual motive, including ideological commitment, and do not establish deception or coercion. [SRC-042](../references/case-004-milrem-robotics.html#src-042) [SRC-043](../references/case-004-milrem-robotics.html#src-043)
+KAPO’s director discussed money and deception across several cases. A later ERR account describes a Telegram offer involving different people. Neither account establishes a payment or a recruitment channel for Milrem. There is insufficient evidence to determine whether anyone offered or paid compensation or whether expected payment influenced participation. The reviewed sources establish no individual motive, including ideological commitment, and do not establish deception or coercion. [SRC-042](../references/case-004-milrem-robotics.html#src-042) [SRC-043](../references/case-004-milrem-robotics.html#src-043)
 
 ### Commissioning and individual knowledge
 
